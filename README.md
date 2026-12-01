@@ -27,6 +27,12 @@ npm run preview
 
 Mở trình duyệt tại URL Vite in ra (thường `http://localhost:5173`).
 
+## Deploy
+
+GitHub Pages (Actions): https://tqninh.github.io/rubic-ask/
+
+`vite.config.ts` sets `base: '/rubic-ask/'` for that path.
+
 ## Luồng sử dụng
 
 1. **Chụp / tải** đủ 6 mặt U, R, F, D, L, B theo gợi ý định hướng.
